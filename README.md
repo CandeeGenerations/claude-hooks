@@ -11,3 +11,13 @@ To run:
 ```bash
 npx tsx index.ts
 ```
+
+Add this to your `package.json` file for the project:
+
+```json
+{
+  "scripts": {
+    "postinstall": "cd .claude/hooks && npm install"
+  }
+}
+```
